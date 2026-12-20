@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Toggle needs review",
+      "command": "needs-action.toggle-needs-review",
+      "words": "needs action review flag mark"
+    }
+  ]
+}
