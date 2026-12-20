@@ -55,6 +55,7 @@
               pkgs.jq
               (herdrFor system)
             ];
+            env.RUST_SRC_PATH = pkgs.rustPlatform.rustLibSrc;
           };
         }
       );
