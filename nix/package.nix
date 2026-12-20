@@ -23,6 +23,16 @@ rustPlatform.buildRustPackage {
     ];
   };
   cargoLock.lockFile = ../Cargo.lock;
+  cargoBuildFlags = [
+    "-p"
+    "herdr-needs-action"
+  ];
+  cargoTestFlags = [
+    "-p"
+    "needs-action"
+    "-p"
+    "herdr-needs-action"
+  ];
 
   # The manifest runs the binary from where `cargo build --release` leaves
   # it, so that one manifest serves `herdr plugin install`, a link to a
